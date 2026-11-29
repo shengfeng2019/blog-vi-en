@@ -4,6 +4,10 @@
 
 ## Articles
 
+- [2026-11-29 Tin ngày 28/11: WLFI giảm một nửa chỉ sau một đêm, Thẩm Bá Dương thua mà thành ngôi sao mới — Giá nhà giảm là chuyện tốt sao?](https://vien.wangshengfeng.dpdns.org/vi/3909850041052759056.md)
+- [2026-11-28 Tin ngày 27/11: Cuối cùng cô ấy đã ra tòa, chip đã tới Thượng Hải, Quốc vụ viện đích thân cứu thị trường](https://vien.wangshengfeng.dpdns.org/vi/1263102294125505388.md)
+- [2026-11-27 Tin ngày 26/11: Ông chủ 9x kêu gọi Tập Cận Bình từ chức, Iran tấn công Kuwait — Ngày thứ ba của vụ Trần Cát Ninh](https://vien.wangshengfeng.dpdns.org/vi/8803755475951086882.md)
+- [2026-11-26 Tin ngày 25/11: Ba số liệu khóa chặt đợt tăng lãi suất, Huawei bị kết tội 10 tội danh — Ngày thứ hai của vụ Trần Cát Ninh](https://vien.wangshengfeng.dpdns.org/vi/3198513437460203011.md)
 - [2026-11-25 Tin ngày 24/11: Trần Cát Ninh bị điều tra, thuế 301 có thể công bố sớm nhất vào thứ Ba — Cuộc điều tra Nvidia vẫn leo thang](https://vien.wangshengfeng.dpdns.org/vi/5637455178665169077.md)
 - [2026-11-24 Tin ngày 23/11: Jensen Huang trở lại sau 11 ngày, cổ phiếu tăng vọt 31,5% — Trump nhận công, cuộc điều tra vẫn chưa kết thúc](https://vien.wangshengfeng.dpdns.org/vi/8847070695541165267.md)
 - [2026-11-23 Tin ngày 22/11: Trump muốn dập lửa, lửa càng cháy mạnh — Chuỗi chip Nvidia và năm sự kiện kinh tế lớn tuần tới](https://vien.wangshengfeng.dpdns.org/vi/8093631785370763939.md)

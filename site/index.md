@@ -4,6 +4,10 @@
 
 ## Articles
 
+- [2026-11-29 Nov 28 Headlines: WLFI Halves Overnight, Shen Boyang Loses but Becomes a Rising Star — Are Falling House Prices a Good Thing?](https://vien.wangshengfeng.dpdns.org/3909850041052759056.md)
+- [2026-11-28 Nov 27 Headlines: She Finally Appeared in Court, Chips Reached Shanghai, the State Council Stepped In to Rescue the Market](https://vien.wangshengfeng.dpdns.org/1263102294125505388.md)
+- [2026-11-27 Nov 26 Headlines: Post-90s Boss Urges Xi Jinping to Step Down, Iran Strikes Kuwait — Day Three of the Chen Jining Case](https://vien.wangshengfeng.dpdns.org/8803755475951086882.md)
+- [2026-11-26 Nov 25 Headlines: Three Data Points Lock In a Rate Hike, Huawei Convicted on 10 Counts — Day Two of the Chen Jining Case](https://vien.wangshengfeng.dpdns.org/3198513437460203011.md)
 - [2026-11-25 Nov 24 Headlines: Chen Jining Under Investigation, Section 301 Tariffs Could Come as Soon as Tuesday — Nvidia Probe Still Escalating](https://vien.wangshengfeng.dpdns.org/5637455178665169077.md)
 - [2026-11-24 Nov 23 Headlines: Jensen Huang Returns After 11 Days, Shares Surge 31.5% — Trump Takes the Credit, the Investigation Isn't Over](https://vien.wangshengfeng.dpdns.org/8847070695541165267.md)
 - [2026-11-23 Nov 22 Headlines: Trump Tried to Put Out the Fire — and It Burned Hotter: the Nvidia Chip Pipeline and Five Big Economic Events Next Week](https://vien.wangshengfeng.dpdns.org/8093631785370763939.md)
