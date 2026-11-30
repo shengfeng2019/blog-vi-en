@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-11-30 Tin ngày 29/11: Tây Ban Nha chuyển sang cánh hữu, cổ phiếu A tăng đòn bẩy, tuần siêu ngân hàng trung ương đã đến](https://vien.wangshengfeng.dpdns.org/vi/8191507630439218988.md)
 - [2026-11-29 Tin ngày 28/11: WLFI giảm một nửa chỉ sau một đêm, Thẩm Bá Dương thua mà thành ngôi sao mới — Giá nhà giảm là chuyện tốt sao?](https://vien.wangshengfeng.dpdns.org/vi/3909850041052759056.md)
 - [2026-11-28 Tin ngày 27/11: Cuối cùng cô ấy đã ra tòa, chip đã tới Thượng Hải, Quốc vụ viện đích thân cứu thị trường](https://vien.wangshengfeng.dpdns.org/vi/1263102294125505388.md)
 - [2026-11-27 Tin ngày 26/11: Ông chủ 9x kêu gọi Tập Cận Bình từ chức, Iran tấn công Kuwait — Ngày thứ ba của vụ Trần Cát Ninh](https://vien.wangshengfeng.dpdns.org/vi/8803755475951086882.md)

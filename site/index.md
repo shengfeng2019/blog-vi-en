@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-11-30 Nov 29 Headlines: Spain Turns Right, A-Shares Add Leverage, a Super Central-Bank Week Arrives](https://vien.wangshengfeng.dpdns.org/8191507630439218988.md)
 - [2026-11-29 Nov 28 Headlines: WLFI Halves Overnight, Shen Boyang Loses but Becomes a Rising Star — Are Falling House Prices a Good Thing?](https://vien.wangshengfeng.dpdns.org/3909850041052759056.md)
 - [2026-11-28 Nov 27 Headlines: She Finally Appeared in Court, Chips Reached Shanghai, the State Council Stepped In to Rescue the Market](https://vien.wangshengfeng.dpdns.org/1263102294125505388.md)
 - [2026-11-27 Nov 26 Headlines: Post-90s Boss Urges Xi Jinping to Step Down, Iran Strikes Kuwait — Day Three of the Chen Jining Case](https://vien.wangshengfeng.dpdns.org/8803755475951086882.md)
