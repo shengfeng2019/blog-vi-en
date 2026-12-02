@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-02 Tin ngày 1/12: Jensen Huang ra điều trần trước Quốc hội, vì sao bí thư tỉnh ủy vẫn phải bầu, vụ án mạng trên sân ga Tokyo, Mỹ–Trung cảnh báo lẫn nhau](https://vien.wangshengfeng.dpdns.org/vi/3717533769202150772.md)
 - [2026-12-01 Tin ngày 30/11: Hai tin đồn về mật mã, một phiên tòa, một báo cáo ngân hàng trung ương, một chuyến thăm cấp nhà nước](https://vien.wangshengfeng.dpdns.org/vi/81446305396118929.md)
 - [2026-11-30 Tin ngày 29/11: Tây Ban Nha chuyển sang cánh hữu, cổ phiếu A tăng đòn bẩy, tuần siêu ngân hàng trung ương đã đến](https://vien.wangshengfeng.dpdns.org/vi/8191507630439218988.md)
 - [2026-11-29 Tin ngày 28/11: WLFI giảm một nửa chỉ sau một đêm, Thẩm Bá Dương thua mà thành ngôi sao mới — Giá nhà giảm là chuyện tốt sao?](https://vien.wangshengfeng.dpdns.org/vi/3909850041052759056.md)

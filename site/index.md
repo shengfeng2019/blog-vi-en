@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-02 Dec 1 Headlines: Jensen Huang Faces Congress, Why a Party Secretary Still Needs an Election, a Tokyo Platform Murder, US–China Warnings](https://vien.wangshengfeng.dpdns.org/3717533769202150772.md)
 - [2026-12-01 Nov 30 Headlines: Two Crypto Rumors, One Trial, One Central-Bank Report, One State Visit](https://vien.wangshengfeng.dpdns.org/81446305396118929.md)
 - [2026-11-30 Nov 29 Headlines: Spain Turns Right, A-Shares Add Leverage, a Super Central-Bank Week Arrives](https://vien.wangshengfeng.dpdns.org/8191507630439218988.md)
 - [2026-11-29 Nov 28 Headlines: WLFI Halves Overnight, Shen Boyang Loses but Becomes a Rising Star — Are Falling House Prices a Good Thing?](https://vien.wangshengfeng.dpdns.org/3909850041052759056.md)
