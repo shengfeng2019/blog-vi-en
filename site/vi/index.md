@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-04 Tin ngày 3/12: Jensen Huang tuyên thệ làm chứng ba giờ, Rubio công khai phản đối, mật khẩu không bị bẻ khóa](https://vien.wangshengfeng.dpdns.org/vi/5501505686514377461.md)
 - [2026-12-03 Tin ngày 2/12: Jensen Huang trở lại Quốc hội, Warren Buffett qua đời, Kim Jong Un thăm Trung Quốc, Huafa gióng hồi chuông cảnh báo](https://vien.wangshengfeng.dpdns.org/vi/7780157471283844561.md)
 - [2026-12-02 Tin ngày 1/12: Jensen Huang ra điều trần trước Quốc hội, vì sao bí thư tỉnh ủy vẫn phải bầu, vụ án mạng trên sân ga Tokyo, Mỹ–Trung cảnh báo lẫn nhau](https://vien.wangshengfeng.dpdns.org/vi/3717533769202150772.md)
 - [2026-12-01 Tin ngày 30/11: Hai tin đồn về mật mã, một phiên tòa, một báo cáo ngân hàng trung ương, một chuyến thăm cấp nhà nước](https://vien.wangshengfeng.dpdns.org/vi/81446305396118929.md)
