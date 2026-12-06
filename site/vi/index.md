@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-06 Tin ngày 5/12: Bản ghi 253 trang được công bố, hai lần khai của Jensen Huang mâu thuẫn nhau; Caixin lấp đầy mảnh ghép còn thiếu](https://vien.wangshengfeng.dpdns.org/vi/2806166577978753298.md)
 - [2026-12-05 Tin ngày 4/12: Nvidia nộp báo cáo quý muộn còn tự nhận khiếm khuyết kiểm soát nội bộ, việc làm giảm, bản ghi giả khuấy động châu Âu](https://vien.wangshengfeng.dpdns.org/vi/2950178240701059458.md)
 - [2026-12-04 Tin ngày 3/12: Jensen Huang tuyên thệ làm chứng ba giờ, Rubio công khai phản đối, mật khẩu không bị bẻ khóa](https://vien.wangshengfeng.dpdns.org/vi/5501505686514377461.md)
 - [2026-12-03 Tin ngày 2/12: Jensen Huang trở lại Quốc hội, Warren Buffett qua đời, Kim Jong Un thăm Trung Quốc, Huafa gióng hồi chuông cảnh báo](https://vien.wangshengfeng.dpdns.org/vi/7780157471283844561.md)

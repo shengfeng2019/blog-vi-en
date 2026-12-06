@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-06 Dec 5 Headlines: 253-Page Transcript Released, Jensen Huang's Two Testimonies Contradict Each Other; Caixin Fills In the Missing Pieces](https://vien.wangshengfeng.dpdns.org/2806166577978753298.md)
 - [2026-12-05 Dec 4 Headlines: Nvidia Files Its Quarterly Report Late and Admits an Internal-Control Weakness, Payrolls Shrink, a Fake Transcript Rattles Europe](https://vien.wangshengfeng.dpdns.org/2950178240701059458.md)
 - [2026-12-04 Dec 3 Headlines: Jensen Huang Testifies Under Oath for Three Hours, Rubio Openly Breaks Ranks, No Passwords Were Cracked](https://vien.wangshengfeng.dpdns.org/5501505686514377461.md)
 - [2026-12-03 Dec 2 Headlines: Jensen Huang Returns to Congress, Warren Buffett Dies, Kim Jong Un Visits China, Huafa Sounds the Alarm](https://vien.wangshengfeng.dpdns.org/7780157471283844561.md)
