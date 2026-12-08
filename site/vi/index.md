@@ -4,6 +4,8 @@
 
 ## Articles
 
+- [2026-12-08 Tin ngày 7/12: Đàm phán sáp nhập đổ vỡ, việc làm lên vị trí hàng đầu, Mỹ công bố danh sách quốc phòng mới](https://vien.wangshengfeng.dpdns.org/vi/6945596091525049538.md)
+- [2026-12-07 Tin ngày 6/12: CIA lần đầu công khai nói về Alice Huang, vụ Lương Kiệt Tài khơi dậy sự đồng cảm của người Hoa toàn nước Mỹ; chứng khoán Mỹ bắt đầu giao dịch 23 giờ](https://vien.wangshengfeng.dpdns.org/vi/4712297256774660186.md)
 - [2026-12-06 Tin ngày 5/12: Bản ghi 253 trang được công bố, hai lần khai của Jensen Huang mâu thuẫn nhau; Caixin lấp đầy mảnh ghép còn thiếu](https://vien.wangshengfeng.dpdns.org/vi/2806166577978753298.md)
 - [2026-12-05 Tin ngày 4/12: Nvidia nộp báo cáo quý muộn còn tự nhận khiếm khuyết kiểm soát nội bộ, việc làm giảm, bản ghi giả khuấy động châu Âu](https://vien.wangshengfeng.dpdns.org/vi/2950178240701059458.md)
 - [2026-12-04 Tin ngày 3/12: Jensen Huang tuyên thệ làm chứng ba giờ, Rubio công khai phản đối, mật khẩu không bị bẻ khóa](https://vien.wangshengfeng.dpdns.org/vi/5501505686514377461.md)

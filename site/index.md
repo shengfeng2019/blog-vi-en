@@ -4,6 +4,8 @@
 
 ## Articles
 
+- [2026-12-08 Dec 7 Headlines: Merger Talks Collapse, Jobs Take Top Billing, US Unveils New Defense List](https://vien.wangshengfeng.dpdns.org/6945596091525049538.md)
+- [2026-12-07 Dec 6 Headlines: CIA Speaks Publicly About Alice Huang for the First Time, the Liang Jiecai Case Stirs Chinese Americans Nationwide; US Stocks Move to 23-Hour Trading](https://vien.wangshengfeng.dpdns.org/4712297256774660186.md)
 - [2026-12-06 Dec 5 Headlines: 253-Page Transcript Released, Jensen Huang's Two Testimonies Contradict Each Other; Caixin Fills In the Missing Pieces](https://vien.wangshengfeng.dpdns.org/2806166577978753298.md)
 - [2026-12-05 Dec 4 Headlines: Nvidia Files Its Quarterly Report Late and Admits an Internal-Control Weakness, Payrolls Shrink, a Fake Transcript Rattles Europe](https://vien.wangshengfeng.dpdns.org/2950178240701059458.md)
 - [2026-12-04 Dec 3 Headlines: Jensen Huang Testifies Under Oath for Three Hours, Rubio Openly Breaks Ranks, No Passwords Were Cracked](https://vien.wangshengfeng.dpdns.org/5501505686514377461.md)
