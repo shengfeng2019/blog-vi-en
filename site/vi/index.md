@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-09 Tin ngày 8/12: Con bài đóng cửa, cáo trạng điểm tên, thị trường dự đoán đoán trúng Thượng Hải](https://vien.wangshengfeng.dpdns.org/vi/2052602514799269509.md)
 - [2026-12-08 Tin ngày 7/12: Đàm phán sáp nhập đổ vỡ, việc làm lên vị trí hàng đầu, Mỹ công bố danh sách quốc phòng mới](https://vien.wangshengfeng.dpdns.org/vi/6945596091525049538.md)
 - [2026-12-07 Tin ngày 6/12: CIA lần đầu công khai nói về Alice Huang, vụ Lương Kiệt Tài khơi dậy sự đồng cảm của người Hoa toàn nước Mỹ; chứng khoán Mỹ bắt đầu giao dịch 23 giờ](https://vien.wangshengfeng.dpdns.org/vi/4712297256774660186.md)
 - [2026-12-06 Tin ngày 5/12: Bản ghi 253 trang được công bố, hai lần khai của Jensen Huang mâu thuẫn nhau; Caixin lấp đầy mảnh ghép còn thiếu](https://vien.wangshengfeng.dpdns.org/vi/2806166577978753298.md)

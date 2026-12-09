@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-09 Dec 8 Headlines: Shutdown as a Bargaining Chip, the Indictment Names Names, the Betting Market Called Shanghai](https://vien.wangshengfeng.dpdns.org/2052602514799269509.md)
 - [2026-12-08 Dec 7 Headlines: Merger Talks Collapse, Jobs Take Top Billing, US Unveils New Defense List](https://vien.wangshengfeng.dpdns.org/6945596091525049538.md)
 - [2026-12-07 Dec 6 Headlines: CIA Speaks Publicly About Alice Huang for the First Time, the Liang Jiecai Case Stirs Chinese Americans Nationwide; US Stocks Move to 23-Hour Trading](https://vien.wangshengfeng.dpdns.org/4712297256774660186.md)
 - [2026-12-06 Dec 5 Headlines: 253-Page Transcript Released, Jensen Huang's Two Testimonies Contradict Each Other; Caixin Fills In the Missing Pieces](https://vien.wangshengfeng.dpdns.org/2806166577978753298.md)
