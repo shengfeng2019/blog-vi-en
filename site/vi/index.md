@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-10 Tin ngày 9/12: Putin nâng giá, dầu diesel trôi dạt, lạm phát Trung Quốc và một phiếu tăng lãi suất](https://vien.wangshengfeng.dpdns.org/vi/2140032548721501924.md)
 - [2026-12-09 Tin ngày 8/12: Con bài đóng cửa, cáo trạng điểm tên, thị trường dự đoán đoán trúng Thượng Hải](https://vien.wangshengfeng.dpdns.org/vi/2052602514799269509.md)
 - [2026-12-08 Tin ngày 7/12: Đàm phán sáp nhập đổ vỡ, việc làm lên vị trí hàng đầu, Mỹ công bố danh sách quốc phòng mới](https://vien.wangshengfeng.dpdns.org/vi/6945596091525049538.md)
 - [2026-12-07 Tin ngày 6/12: CIA lần đầu công khai nói về Alice Huang, vụ Lương Kiệt Tài khơi dậy sự đồng cảm của người Hoa toàn nước Mỹ; chứng khoán Mỹ bắt đầu giao dịch 23 giờ](https://vien.wangshengfeng.dpdns.org/vi/4712297256774660186.md)
