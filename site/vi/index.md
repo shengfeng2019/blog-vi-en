@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-11 Tin ngày 10/12: Rubio không trả lời về tội phạm chiến tranh, hội nghị kinh tế không đưa con số, chứng khoán Mỹ giảm 3%](https://vien.wangshengfeng.dpdns.org/vi/2336174868213872721.md)
 - [2026-12-10 Tin ngày 9/12: Putin nâng giá, dầu diesel trôi dạt, lạm phát Trung Quốc và một phiếu tăng lãi suất](https://vien.wangshengfeng.dpdns.org/vi/2140032548721501924.md)
 - [2026-12-09 Tin ngày 8/12: Con bài đóng cửa, cáo trạng điểm tên, thị trường dự đoán đoán trúng Thượng Hải](https://vien.wangshengfeng.dpdns.org/vi/2052602514799269509.md)
 - [2026-12-08 Tin ngày 7/12: Đàm phán sáp nhập đổ vỡ, việc làm lên vị trí hàng đầu, Mỹ công bố danh sách quốc phòng mới](https://vien.wangshengfeng.dpdns.org/vi/6945596091525049538.md)
