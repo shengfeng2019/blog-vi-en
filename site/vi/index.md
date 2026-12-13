@@ -4,6 +4,8 @@
 
 ## Articles
 
+- [2026-12-13 Tin ngày 12/12: Danh sách lưu vong Cuba, Tập đưa 200 người sang Mỹ, vụ nổ Serbia](https://vien.wangshengfeng.dpdns.org/vi/7998479897183175386.md)
+- [2026-12-12 Tin ngày 11/12: Hòa Thân Nam Kinh 2,214 tỷ, đánh bom cầu Kyiv, bức ảnh bên giường](https://vien.wangshengfeng.dpdns.org/vi/7100137775421864317.md)
 - [2026-12-11 Tin ngày 10/12: Rubio không trả lời về tội phạm chiến tranh, hội nghị kinh tế không đưa con số, chứng khoán Mỹ giảm 3%](https://vien.wangshengfeng.dpdns.org/vi/2336174868213872721.md)
 - [2026-12-10 Tin ngày 9/12: Putin nâng giá, dầu diesel trôi dạt, lạm phát Trung Quốc và một phiếu tăng lãi suất](https://vien.wangshengfeng.dpdns.org/vi/2140032548721501924.md)
 - [2026-12-09 Tin ngày 8/12: Con bài đóng cửa, cáo trạng điểm tên, thị trường dự đoán đoán trúng Thượng Hải](https://vien.wangshengfeng.dpdns.org/vi/2052602514799269509.md)

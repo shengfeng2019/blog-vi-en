@@ -4,6 +4,8 @@
 
 ## Articles
 
+- [2026-12-13 Dec 12 Headlines: The Cuba Exile List, Xi Brings 200 People to the US, the Serbia Explosion](https://vien.wangshengfeng.dpdns.org/7998479897183175386.md)
+- [2026-12-12 Dec 11 Headlines: Nanjing's Heshen Took 2.214 Billion Yuan, Kyiv Bridge Bombed, the Bedside Photo](https://vien.wangshengfeng.dpdns.org/7100137775421864317.md)
 - [2026-12-11 Dec 10 Headlines: Rubio Won't Answer on War Crimes, the Economic Conference Gives No Numbers, US Stocks Fall 3%](https://vien.wangshengfeng.dpdns.org/2336174868213872721.md)
 - [2026-12-10 Dec 9 Headlines: Putin Raises His Price, Diesel Drifts at Sea, China's Inflation and One Rate-Hike Vote](https://vien.wangshengfeng.dpdns.org/2140032548721501924.md)
 - [2026-12-09 Dec 8 Headlines: Shutdown as a Bargaining Chip, the Indictment Names Names, the Betting Market Called Shanghai](https://vien.wangshengfeng.dpdns.org/2052602514799269509.md)
