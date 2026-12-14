@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact · Daily News Digest</title>
+<meta name="description" content="Contact Daily News Digest: corrections, translation feedback and general questions.">
+<meta name="google-site-verification" content="6CYDOi02qpe34esfZv_u8o-ZGSgHrve36DCVfzcuHqQ" />
+<link rel="canonical" href="https://vien.wangshengfeng.dpdns.org/contact.html">
+<link rel="alternate" hreflang="en" href="https://vien.wangshengfeng.dpdns.org/contact.html">
+<link rel="alternate" hreflang="vi" href="https://vien.wangshengfeng.dpdns.org/vi/contact.html">
+<link rel="alternate" hreflang="x-default" href="https://vien.wangshengfeng.dpdns.org/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact">
+<meta property="og:description" content="Contact Daily News Digest: corrections, translation feedback and general questions.">
+<meta property="og:url" content="https://vien.wangshengfeng.dpdns.org/contact.html">
+<meta property="og:site_name" content="Daily News Digest">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Contact">
+<meta name="twitter:description" content="Contact Daily News Digest: corrections, translation feedback and general questions.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📰</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html">Daily News Digest</a>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <span class="lang-sw"><a class="active" href="index.html">EN</a><a href="vi/index.html">VI</a></span>
+      <button id="themeBtn" aria-label="toggle theme" title="toggle theme">◐</button>
+    </div>
+  </div>
+</nav>
+<main class="wrap">
+<article class="article">
+  <div class="kicker">DAILY NEWS DIGEST</div>
+  <h1>Contact</h1>
+  <div class="meta">December 14, 2026</div>
+  <div class="post-body">
+
+<p>Daily News Digest (English and Vietnamese edition) is published by
+Shengfeng Wang. The fastest way to reach us is email:</p>
+<p><strong><a href="mailto:wangshengfeng2012@gmail.com">wangshengfeng2012@gmail.com</a></strong></p>
+<h2>What to write about</h2>
+<p><strong>Corrections.</strong> If a figure, name, date or translation looks
+wrong, send the article link and the passage in question. Substantive
+corrections are made in the Chinese original and carried over to both
+translations.</p>
+<p><strong>Translation feedback.</strong> If an English or Vietnamese passage
+reads awkwardly or changes the meaning of the original, tell us which edition
+and paragraph.</p>
+<p><strong>Copyright.</strong> Articles here are translations of our own
+Chinese publication. If you believe any material on this site infringes your
+rights, email us with the URL and details and we will review it promptly.</p>
+<p>We read every message, but as a one-person publication we may not be able
+to reply to all of them.</p>
+
+  </div>
+  <p class="back"><a href="index.html">← Back to home</a></p>
+</article>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Shengfeng Wang · Daily News Digest</span>
+    <span><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="contact.html">Contact</a></span>
+    <span>Translated from <a href="https://blog.ltshijie.dpdns.org" target="_blank" rel="noopener">每日要闻综述</a></span>
+  </div>
+</footer>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  try{
+    var saved=localStorage.getItem('theme');
+    if(saved==='light'||saved==='dark') root.setAttribute('data-theme',saved);
+  }catch(e){}
+  function syncIcon(){
+    var t=root.getAttribute('data-theme');
+    var dark = t==='dark' || (t==='auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+    btn.textContent = dark ? '◑' : '◐';
+  }
+  btn.addEventListener('click',function(){
+    var t=root.getAttribute('data-theme');
+    var dark = t==='dark' || (t==='auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = dark ? 'light' : 'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next);}catch(e){}
+    syncIcon();
+  });
+  syncIcon();
+})();
+</script>
+</body>
+</html>

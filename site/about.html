@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About · Daily News Digest</title>
+<meta name="description" content="About Daily News Digest: who publishes this English and Vietnamese daily finance and current-affairs digest, and how each edition is produced.">
+<meta name="google-site-verification" content="6CYDOi02qpe34esfZv_u8o-ZGSgHrve36DCVfzcuHqQ" />
+<link rel="canonical" href="https://vien.wangshengfeng.dpdns.org/about.html">
+<link rel="alternate" hreflang="en" href="https://vien.wangshengfeng.dpdns.org/about.html">
+<link rel="alternate" hreflang="vi" href="https://vien.wangshengfeng.dpdns.org/vi/about.html">
+<link rel="alternate" hreflang="x-default" href="https://vien.wangshengfeng.dpdns.org/about.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About">
+<meta property="og:description" content="About Daily News Digest: who publishes this English and Vietnamese daily finance and current-affairs digest, and how each edition is produced.">
+<meta property="og:url" content="https://vien.wangshengfeng.dpdns.org/about.html">
+<meta property="og:site_name" content="Daily News Digest">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="About">
+<meta name="twitter:description" content="About Daily News Digest: who publishes this English and Vietnamese daily finance and current-affairs digest, and how each edition is produced.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📰</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html">Daily News Digest</a>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <span class="lang-sw"><a class="active" href="index.html">EN</a><a href="vi/index.html">VI</a></span>
+      <button id="themeBtn" aria-label="toggle theme" title="toggle theme">◐</button>
+    </div>
+  </div>
+</nav>
+<main class="wrap">
+<article class="article">
+  <div class="kicker">DAILY NEWS DIGEST</div>
+  <h1>About</h1>
+  <div class="meta">December 14, 2026</div>
+  <div class="post-body">
+
+<p><strong>Daily News Digest</strong> is the English and Vietnamese edition of
+<a href="https://blog.ltshijie.dpdns.org" target="_blank" rel="noopener">每日要闻综述</a>
+(Daily Finance Headlines), a Chinese-language daily digest of global and China
+finance and current-affairs news. It is published by Shengfeng Wang.</p>
+<h2>What we publish</h2>
+<p>Every morning (Beijing time) we publish one long-form edition covering the
+previous day's most important stories: markets and macroeconomics, technology
+companies, geopolitics, and China-related developments, with the figures and
+sources behind each claim checked before publication. Each edition is then
+translated in full into English and Vietnamese and posted here, so readers who
+do not read Chinese can follow the same reporting.</p>
+<h2>How an edition is made</h2>
+<p>Each edition starts from the day's Chinese manuscript. Key facts, numbers,
+names and dates are verified against primary or reputable secondary sources,
+uncertain claims are flagged as such in the text, and the finished article is
+reviewed by the publisher before it goes live. Translations are produced from
+the verified Chinese text and reviewed for names, figures and meaning; the
+Chinese original remains the version of record and is linked from every
+article.</p>
+<h2>Corrections</h2>
+<p>If you spot an error in a figure, name or translation, please tell us via
+the <a href="contact.html">contact page</a>. Substantive corrections are made
+in the Chinese original and carried over to both translations.</p>
+
+  </div>
+  <p class="back"><a href="index.html">← Back to home</a></p>
+</article>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Shengfeng Wang · Daily News Digest</span>
+    <span><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="contact.html">Contact</a></span>
+    <span>Translated from <a href="https://blog.ltshijie.dpdns.org" target="_blank" rel="noopener">每日要闻综述</a></span>
+  </div>
+</footer>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  try{
+    var saved=localStorage.getItem('theme');
+    if(saved==='light'||saved==='dark') root.setAttribute('data-theme',saved);
+  }catch(e){}
+  function syncIcon(){
+    var t=root.getAttribute('data-theme');
+    var dark = t==='dark' || (t==='auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+    btn.textContent = dark ? '◑' : '◐';
+  }
+  btn.addEventListener('click',function(){
+    var t=root.getAttribute('data-theme');
+    var dark = t==='dark' || (t==='auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = dark ? 'light' : 'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next);}catch(e){}
+    syncIcon();
+  });
+  syncIcon();
+})();
+</script>
+</body>
+</html>
