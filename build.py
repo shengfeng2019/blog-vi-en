@@ -116,9 +116,19 @@ def nav_html(lang, prefix):
 </nav>"""
 
 
-FOOTER_HTML = """<footer>
+def footer_html(lang, prefix):
+    if lang == "en":
+        links = (f'<a href="{prefix}about.html">About</a> · '
+                 f'<a href="{prefix}privacy.html">Privacy Policy</a> · '
+                 f'<a href="{prefix}contact.html">Contact</a>')
+    else:
+        links = (f'<a href="{prefix}vi/about.html">Giới thiệu</a> · '
+                 f'<a href="{prefix}vi/privacy.html">Chính sách bảo mật</a> · '
+                 f'<a href="{prefix}vi/contact.html">Liên hệ</a>')
+    return f"""<footer>
   <div class="wrap">
     <span>© 2026 Shengfeng Wang · Daily News Digest</span>
+    <span>{links}</span>
     <span>Translated from <a href="https://blog.ltshijie.dpdns.org" target="_blank" rel="noopener">每日要闻综述</a></span>
   </div>
 </footer>"""
@@ -198,7 +208,7 @@ def page_shell(lang, title, desc, body_html, canonical="", prefix="", html_lang=
 <main class="wrap">
 {body_html}
 </main>
-{FOOTER_HTML}
+{footer_html(lang, prefix)}
 {THEME_JS}
 </body>
 </html>
@@ -695,6 +705,226 @@ def write_guide_page():
     print("GUIDE_OK slug=%s" % GUIDE_SLUG)
 
 
+CONTACT_EMAIL = "wangshengfeng2012@gmail.com"
+COMPLIANCE_DATE = "2026-12-14"
+
+COMPLIANCE_PAGES = {
+    "about": {
+        "en": ("About", "About Daily News Digest: who publishes this English and Vietnamese daily finance and current-affairs digest, and how each edition is produced.", """
+<p><strong>Daily News Digest</strong> is the English and Vietnamese edition of
+<a href="https://blog.ltshijie.dpdns.org" target="_blank" rel="noopener">每日要闻综述</a>
+(Daily Finance Headlines), a Chinese-language daily digest of global and China
+finance and current-affairs news. It is published by Shengfeng Wang.</p>
+<h2>What we publish</h2>
+<p>Every morning (Beijing time) we publish one long-form edition covering the
+previous day's most important stories: markets and macroeconomics, technology
+companies, geopolitics, and China-related developments, with the figures and
+sources behind each claim checked before publication. Each edition is then
+translated in full into English and Vietnamese and posted here, so readers who
+do not read Chinese can follow the same reporting.</p>
+<h2>How an edition is made</h2>
+<p>Each edition starts from the day's Chinese manuscript. Key facts, numbers,
+names and dates are verified against primary or reputable secondary sources,
+uncertain claims are flagged as such in the text, and the finished article is
+reviewed by the publisher before it goes live. Translations are produced from
+the verified Chinese text and reviewed for names, figures and meaning; the
+Chinese original remains the version of record and is linked from every
+article.</p>
+<h2>Corrections</h2>
+<p>If you spot an error in a figure, name or translation, please tell us via
+the <a href="contact.html">contact page</a>. Substantive corrections are made
+in the Chinese original and carried over to both translations.</p>
+"""),
+        "vi": ("Giới thiệu", "Giới thiệu Điểm Tin Hằng Ngày: ai xuất bản bản tin tài chính và thời sự hằng ngày bằng tiếng Anh và tiếng Việt này, và mỗi số được biên soạn như thế nào.", """
+<p><strong>Điểm Tin Hằng Ngày</strong> là ấn bản tiếng Anh và tiếng Việt của
+<a href="https://blog.ltshijie.dpdns.org" target="_blank" rel="noopener">每日要闻综述</a>
+(Điểm Tin Tài Chính Hằng Ngày), bản tin hằng ngày bằng tiếng Trung về tài
+chính và thời sự toàn cầu cùng Trung Quốc. Trang do Shengfeng Wang xuất bản.</p>
+<h2>Chúng tôi đăng gì</h2>
+<p>Mỗi buổi sáng (giờ Bắc Kinh), chúng tôi đăng một số dài tổng hợp những tin
+quan trọng nhất của ngày hôm trước: thị trường và kinh tế vĩ mô, các công ty
+công nghệ, địa chính trị và các diễn biến liên quan đến Trung Quốc, với số
+liệu và nguồn của từng thông tin được kiểm chứng trước khi đăng. Mỗi số sau
+đó được dịch toàn văn sang tiếng Anh và tiếng Việt và đăng tại đây, để độc
+giả không đọc tiếng Trung vẫn theo dõi được cùng nội dung.</p>
+<h2>Mỗi số được biên soạn như thế nào</h2>
+<p>Mỗi số bắt đầu từ bản thảo tiếng Trung của ngày. Các dữ kiện, con số, tên
+riêng và ngày tháng quan trọng được đối chiếu với nguồn gốc hoặc nguồn thứ
+cấp uy tín, những thông tin chưa chắc chắn được ghi rõ trong bài, và bài hoàn
+chỉnh được người xuất bản rà soát trước khi đăng. Bản dịch được thực hiện từ
+bản tiếng Trung đã kiểm chứng và được rà soát về tên riêng, số liệu và ý
+nghĩa; bản gốc tiếng Trung là bản chính thức và được liên kết từ mỗi bài.</p>
+<h2>Đính chính</h2>
+<p>Nếu bạn phát hiện sai sót về số liệu, tên riêng hay bản dịch, xin thông báo
+qua <a href="contact.html">trang liên hệ</a>. Các đính chính quan trọng sẽ
+được sửa ở bản gốc tiếng Trung và cập nhật sang cả hai bản dịch.</p>
+"""),
+    },
+    "privacy": {
+        "en": ("Privacy Policy", "Privacy policy for Daily News Digest (vien.wangshengfeng.dpdns.org): cookies, advertising, analytics and your choices.", """
+<p>This policy explains what information is collected when you visit
+<strong>vien.wangshengfeng.dpdns.org</strong> (Daily News Digest, English and
+Vietnamese edition), published by Shengfeng Wang. Last updated: December 14,
+2026.</p>
+<h2>Information we collect</h2>
+<p>We do not ask you to register, and we do not collect names, email addresses
+or other personal information through this site. The site stores one
+preference on your device (your light/dark theme choice) in your browser's
+local storage; it never leaves your device. Our hosting providers may keep
+standard server logs (IP address, browser type, pages requested, timestamps)
+for security and reliability.</p>
+<h2>Cookies and advertising</h2>
+<p>Third-party vendors, including Google, may use cookies to serve ads based
+on your prior visits to this and other websites. Google's use of advertising
+cookies enables it and its partners to serve ads to you based on your visit to
+this site and/or other sites on the Internet. You may opt out of personalized
+advertising by visiting
+<a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>,
+or opt out of some third-party vendors' use of cookies for personalized
+advertising at
+<a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info</a>.
+You can also block or delete cookies in your browser settings; the articles
+remain fully readable without them.</p>
+<h2>Analytics</h2>
+<p>We may use privacy-respecting, aggregate traffic statistics (such as page
+view counts) to understand which editions readers find useful. These
+statistics do not identify individual readers.</p>
+<h2>External links</h2>
+<p>Articles link to external sources, including the Chinese original at
+blog.ltshijie.dpdns.org. We are not responsible for the privacy practices of
+external sites; please review their policies.</p>
+<h2>Children</h2>
+<p>This site is a general-audience news publication and is not directed at
+children under 13.</p>
+<h2>Changes and contact</h2>
+<p>If this policy changes, the updated version will be posted on this page
+with a new date. Questions about privacy can be sent via the
+<a href="contact.html">contact page</a>.</p>
+"""),
+        "vi": ("Chính sách bảo mật", "Chính sách bảo mật của Điểm Tin Hằng Ngày (vien.wangshengfeng.dpdns.org): cookie, quảng cáo, thống kê truy cập và lựa chọn của bạn.", """
+<p>Chính sách này giải thích thông tin nào được thu thập khi bạn truy cập
+<strong>vien.wangshengfeng.dpdns.org</strong> (Điểm Tin Hằng Ngày, ấn bản
+tiếng Anh và tiếng Việt), do Shengfeng Wang xuất bản. Cập nhật lần cuối:
+14 tháng 12 năm 2026.</p>
+<h2>Thông tin chúng tôi thu thập</h2>
+<p>Chúng tôi không yêu cầu đăng ký và không thu thập tên, địa chỉ email hay
+thông tin cá nhân khác qua trang này. Trang lưu một tùy chọn trên thiết bị
+của bạn (lựa chọn giao diện sáng/tối) trong bộ nhớ cục bộ của trình duyệt;
+thông tin này không rời khỏi thiết bị. Các nhà cung cấp lưu trữ có thể giữ
+nhật ký máy chủ tiêu chuẩn (địa chỉ IP, loại trình duyệt, trang được yêu
+cầu, thời gian) vì lý do bảo mật và độ tin cậy.</p>
+<h2>Cookie và quảng cáo</h2>
+<p>Các nhà cung cấp bên thứ ba, bao gồm Google, có thể sử dụng cookie để
+hiển thị quảng cáo dựa trên các lần truy cập trước của bạn vào trang này và
+các trang web khác. Việc Google sử dụng cookie quảng cáo cho phép Google và
+các đối tác hiển thị quảng cáo dựa trên lần truy cập của bạn vào trang này
+và/hoặc các trang khác trên Internet. Bạn có thể tắt quảng cáo cá nhân hóa
+tại
+<a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Cài đặt quảng cáo của Google</a>,
+hoặc tắt việc một số nhà cung cấp bên thứ ba sử dụng cookie cho quảng cáo cá
+nhân hóa tại
+<a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info</a>.
+Bạn cũng có thể chặn hoặc xóa cookie trong cài đặt trình duyệt; các bài viết
+vẫn đọc được đầy đủ khi không có cookie.</p>
+<h2>Thống kê truy cập</h2>
+<p>Chúng tôi có thể sử dụng thống kê lưu lượng tổng hợp, tôn trọng quyền
+riêng tư (như số lượt xem trang) để hiểu số nào hữu ích với độc giả. Các
+thống kê này không xác định danh tính từng độc giả.</p>
+<h2>Liên kết bên ngoài</h2>
+<p>Các bài viết liên kết tới nguồn bên ngoài, bao gồm bản gốc tiếng Trung tại
+blog.ltshijie.dpdns.org. Chúng tôi không chịu trách nhiệm về thực tiễn bảo
+mật của các trang bên ngoài; vui lòng xem chính sách của họ.</p>
+<h2>Trẻ em</h2>
+<p>Trang này là ấn phẩm tin tức dành cho độc giả phổ thông và không hướng tới
+trẻ em dưới 13 tuổi.</p>
+<h2>Thay đổi và liên hệ</h2>
+<p>Nếu chính sách này thay đổi, phiên bản cập nhật sẽ được đăng tại trang này
+kèm ngày mới. Câu hỏi về quyền riêng tư có thể gửi qua
+<a href="contact.html">trang liên hệ</a>.</p>
+"""),
+    },
+    "contact": {
+        "en": ("Contact", "Contact Daily News Digest: corrections, translation feedback and general questions.", """
+<p>Daily News Digest (English and Vietnamese edition) is published by
+Shengfeng Wang. The fastest way to reach us is email:</p>
+<p><strong><a href="mailto:%s">%s</a></strong></p>
+<h2>What to write about</h2>
+<p><strong>Corrections.</strong> If a figure, name, date or translation looks
+wrong, send the article link and the passage in question. Substantive
+corrections are made in the Chinese original and carried over to both
+translations.</p>
+<p><strong>Translation feedback.</strong> If an English or Vietnamese passage
+reads awkwardly or changes the meaning of the original, tell us which edition
+and paragraph.</p>
+<p><strong>Copyright.</strong> Articles here are translations of our own
+Chinese publication. If you believe any material on this site infringes your
+rights, email us with the URL and details and we will review it promptly.</p>
+<p>We read every message, but as a one-person publication we may not be able
+to reply to all of them.</p>
+""" % (CONTACT_EMAIL, CONTACT_EMAIL)),
+        "vi": ("Liên hệ", "Liên hệ Điểm Tin Hằng Ngày: đính chính, góp ý bản dịch và các câu hỏi chung.", """
+<p>Điểm Tin Hằng Ngày (ấn bản tiếng Anh và tiếng Việt) do Shengfeng Wang xuất
+bản. Cách liên hệ nhanh nhất là email:</p>
+<p><strong><a href="mailto:%s">%s</a></strong></p>
+<h2>Nội dung liên hệ</h2>
+<p><strong>Đính chính.</strong> Nếu số liệu, tên riêng, ngày tháng hay bản
+dịch có vẻ sai, hãy gửi liên kết bài viết và đoạn liên quan. Các đính chính
+quan trọng sẽ được sửa ở bản gốc tiếng Trung và cập nhật sang cả hai bản
+dịch.</p>
+<p><strong>Góp ý bản dịch.</strong> Nếu đoạn tiếng Anh hoặc tiếng Việt nào
+khó hiểu hoặc làm thay đổi ý nghĩa bản gốc, hãy cho chúng tôi biết số báo và
+đoạn văn.</p>
+<p><strong>Bản quyền.</strong> Các bài viết tại đây là bản dịch từ ấn phẩm
+tiếng Trung của chính chúng tôi. Nếu bạn cho rằng nội dung nào trên trang xâm
+phạm quyền của bạn, hãy gửi email kèm URL và chi tiết, chúng tôi sẽ xem xét
+kịp thời.</p>
+<p>Chúng tôi đọc mọi tin nhắn, nhưng vì là ấn phẩm một người nên có thể không
+trả lời được tất cả.</p>
+""" % (CONTACT_EMAIL, CONTACT_EMAIL)),
+    },
+}
+
+
+def write_compliance_pages():
+    for slug, langs in COMPLIANCE_PAGES.items():
+        for lang in ("en", "vi"):
+            title, desc, body_html = langs[lang]
+            site_name = SITE_NAME_EN if lang == "en" else SITE_NAME_VI
+            own_url = (f"{VIEN_BASE}/{slug}.html" if lang == "en"
+                       else f"{VIEN_BASE}/vi/{slug}.html")
+            other_url = (f"{VIEN_BASE}/vi/{slug}.html" if lang == "en"
+                         else f"{VIEN_BASE}/{slug}.html")
+            back = "← Back to home" if lang == "en" else "← Về trang chủ"
+            kicker = site_name.upper()
+            body = f"""<article class="article">
+  <div class="kicker">{htmlmod.escape(kicker)}</div>
+  <h1>{htmlmod.escape(title)}</h1>
+  <div class="meta">{fmt_date(COMPLIANCE_DATE, lang)}</div>
+  <div class="post-body">
+{body_html}
+  </div>
+  <p class="back"><a href="index.html">{back}</a></p>
+</article>"""
+            pairs = [("en", f"{VIEN_BASE}/{slug}.html"),
+                     ("vi", f"{VIEN_BASE}/vi/{slug}.html")]
+            head_extra = "\n".join([
+                hreflang_links(pairs, f"{VIEN_BASE}/{slug}.html"),
+                og_tags(title, desc, own_url, site_name),
+            ])
+            out = page_shell(lang, title + " · " + site_name, desc, body,
+                             canonical=own_url,
+                             prefix="" if lang == "en" else "../",
+                             html_lang=lang, head_extra=head_extra)
+            out_path = (os.path.join(OUT_DIR, slug + ".html") if lang == "en"
+                        else os.path.join(OUT_DIR, "vi", slug + ".html"))
+            os.makedirs(os.path.dirname(out_path), exist_ok=True)
+            with open(out_path, "w", encoding="utf-8") as f:
+                f.write(out)
+    with open(os.path.join(OUT_DIR, "ads.txt"), "w", encoding="utf-8") as f:
+        f.write("google.com, pub-4340472858856827, DIRECT, f08c47fec0942fa0\n")
+    print("COMPLIANCE_OK pages=%d ads.txt=1" % (len(COMPLIANCE_PAGES) * 2))
+
+
 def write_article_md(post, lang, out_path):
     pid = post["pid"]
     own_url = (f"{VIEN_BASE}/{pid}.html" if lang == "en"
@@ -787,6 +1017,7 @@ def main():
             write_article_md(p, "vi", os.path.join(OUT_DIR, "vi", f"{p['pid']}.md"))
     write_images()
     write_guide_page()
+    write_compliance_pages()
     write_sitemap_robots(posts)
     write_llms_txt(posts)
     write_readme(len(posts))
