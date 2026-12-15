@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-15 Tin ngày 14/12: Động đất Cam Túc 62 người chết, Takaichi chất vấn ba câu trước mặt Tập Cận Bình, thuế tiêu dùng chuyển về khâu bán lẻ](https://vien.wangshengfeng.dpdns.org/vi/4074082032153642.md)
 - [2026-12-14 Tin ngày 13/12: Danh sách đóng cửa G20, 49 nước miễn visa thiếu Mỹ, sóng gió người em họ trong vụ Liang Jiecai](https://vien.wangshengfeng.dpdns.org/vi/6836692695055148490.md)
 - [2026-12-13 Tin ngày 12/12: Danh sách lưu vong Cuba, Tập đưa 200 người sang Mỹ, vụ nổ Serbia](https://vien.wangshengfeng.dpdns.org/vi/7998479897183175386.md)
 - [2026-12-12 Tin ngày 11/12: Hòa Thân Nam Kinh 2,214 tỷ, đánh bom cầu Kyiv, bức ảnh bên giường](https://vien.wangshengfeng.dpdns.org/vi/7100137775421864317.md)

@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-15 Dec 14 Headlines: 62 Dead in Gansu Earthquake, Takaichi's Three Questions to Xi's Face, Consumption Tax Moves to the Retail End](https://vien.wangshengfeng.dpdns.org/4074082032153642.md)
 - [2026-12-14 Dec 13 Headlines: The G20 Closed-Door List, 49 Visa-Free Countries but Not the US, the Cousin Row in the Liang Jiecai Case](https://vien.wangshengfeng.dpdns.org/6836692695055148490.md)
 - [2026-12-13 Dec 12 Headlines: The Cuba Exile List, Xi Brings 200 People to the US, the Serbia Explosion](https://vien.wangshengfeng.dpdns.org/7998479897183175386.md)
 - [2026-12-12 Dec 11 Headlines: Nanjing's Heshen Took 2.214 Billion Yuan, Kyiv Bridge Bombed, the Bedside Photo](https://vien.wangshengfeng.dpdns.org/7100137775421864317.md)
