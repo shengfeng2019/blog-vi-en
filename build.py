@@ -460,7 +460,14 @@ def write_sitemap_robots(posts):
     with open(os.path.join(OUT_DIR, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
     with open(os.path.join(OUT_DIR, "robots.txt"), "w", encoding="utf-8") as f:
-        f.write("User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % VIEN_BASE)
+        f.write("# AI search crawlers explicitly welcome (GEO, 2026-12-15)\n"
+            "User-agent: OAI-SearchBot\nAllow: /\n\n"
+            "User-agent: ChatGPT-User\nAllow: /\n\n"
+            "User-agent: PerplexityBot\nAllow: /\n\n"
+            "User-agent: Claude-SearchBot\nAllow: /\n\n"
+            "User-agent: Claude-User\nAllow: /\n\n"
+            "User-agent: Bingbot\nAllow: /\n\n"
+            "User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % VIEN_BASE)
     print("SITEMAP_OK urls=%d" % len(urls))
 
 
