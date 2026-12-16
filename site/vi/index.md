@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-16 Tin ngày 15/12: Trump công khai phân thích ghét, đình chiến chỉ gia hạn hai tháng, Lutnick đấu đá trước điều trần](https://vien.wangshengfeng.dpdns.org/vi/2839034425703419525.md)
 - [2026-12-15 Tin ngày 14/12: Động đất Cam Túc 62 người chết, Takaichi chất vấn ba câu trước mặt Tập Cận Bình, thuế tiêu dùng chuyển về khâu bán lẻ](https://vien.wangshengfeng.dpdns.org/vi/4074082032153642.md)
 - [2026-12-14 Tin ngày 13/12: Danh sách đóng cửa G20, 49 nước miễn visa thiếu Mỹ, sóng gió người em họ trong vụ Liang Jiecai](https://vien.wangshengfeng.dpdns.org/vi/6836692695055148490.md)
 - [2026-12-13 Tin ngày 12/12: Danh sách lưu vong Cuba, Tập đưa 200 người sang Mỹ, vụ nổ Serbia](https://vien.wangshengfeng.dpdns.org/vi/7998479897183175386.md)
