@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-18 Dec 17 Headlines: US Stocks Rebound Violently, Lutnick Hearing Grabs the Narrative, Epstein Bill Veto Overridden](https://vien.wangshengfeng.dpdns.org/4916853709756195524.md)
 - [2026-12-17 Dec 16 Headlines: Chinese Readout Grabs the Narrative, Nvidia Evaporates $2.9 Trillion, BofA Puts a China Recession on the Tail-Risk List](https://vien.wangshengfeng.dpdns.org/4187928730732490861.md)
 - [2026-12-16 Dec 15 Headlines: Trump Sorts Likes and Dislikes in Public, Truce Extended by Only Two Months, Lutnick Feuds Before His Hearing](https://vien.wangshengfeng.dpdns.org/2839034425703419525.md)
 - [2026-12-15 Dec 14 Headlines: 62 Dead in Gansu Earthquake, Takaichi's Three Questions to Xi's Face, Consumption Tax Moves to the Retail End](https://vien.wangshengfeng.dpdns.org/4074082032153642.md)
