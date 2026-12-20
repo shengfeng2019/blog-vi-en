@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-20 Tin ngày 19/12: Đánh Đài Loan hay giữ Trung Nam Hải, thông cáo bị bóc mẽ, răn đe Cuba leo thang](https://vien.wangshengfeng.dpdns.org/vi/198027805723846641.md)
 - [2026-12-19 Tin ngày 18/12: SpaceX bị Quốc hội để mắt, luật xe kết nối chặn xe Trung Quốc, trách nhiệm luôn thuộc về người khác](https://vien.wangshengfeng.dpdns.org/vi/889957906109499401.md)
 - [2026-12-18 Tin ngày 17/12: Chứng khoán Mỹ bật mạnh, phiên điều trần Lutnick giành quyền dẫn dắt câu chuyện, phủ quyết dự luật Epstein bị bác bỏ](https://vien.wangshengfeng.dpdns.org/vi/4916853709756195524.md)
 - [2026-12-17 Tin ngày 16/12: Thông cáo phía Trung Quốc giành quyền dẫn dắt câu chuyện, Nvidia bốc hơi 2,9 nghìn tỷ, Bank of America đưa suy thoái Trung Quốc vào rủi ro đuôi](https://vien.wangshengfeng.dpdns.org/vi/4187928730732490861.md)
