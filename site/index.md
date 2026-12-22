@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-22 Dec 21 Headlines: AI Agents Lose a Third, Who Pays for Shanghai's Hard-to-Get Rides, a Provincial Party Chief Reads Banned Books](https://vien.wangshengfeng.dpdns.org/1710629157165492339.md)
 - [2026-12-21 Dec 20 Headlines: The Diseased-Pork Chain Went Blind, Vance Booed by His Own Side, the Santa Rally Must Clear the PCE Hurdle First](https://vien.wangshengfeng.dpdns.org/1806911653021542381.md)
 - [2026-12-20 Dec 19 Headlines: Strike Taiwan or Hold Zhongnanhai, the Readout Gets Fact-Checked, Cuba Deterrence Escalates](https://vien.wangshengfeng.dpdns.org/198027805723846641.md)
 - [2026-12-19 Dec 18 Headlines: SpaceX in Congress's Sights, Connected-Vehicle Law Blocks Chinese Cars, the Blame Is Always Someone Else's](https://vien.wangshengfeng.dpdns.org/889957906109499401.md)
