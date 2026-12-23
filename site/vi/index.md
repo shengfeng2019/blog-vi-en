@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-23 Tin ngày 22/12: Quốc hội 331 so với 0 thu hồi ngưỡng chip, sổ 62 người chết Hội Ninh chỉ báo tử số, tên lửa quỹ đạo](https://vien.wangshengfeng.dpdns.org/vi/3938605395493061661.md)
 - [2026-12-22 Tin ngày 21/12: Tác nhân AI lỗ một phần ba, ai trả tiền cho việc khó gọi xe ở Thượng Hải, bí thư tỉnh ủy đọc sách cấm](https://vien.wangshengfeng.dpdns.org/vi/1710629157165492339.md)
 - [2026-12-21 Tin ngày 20/12: Thịt lợn bệnh cả chuỗi mù lòa, Vance bị chính phe mình la ó, sóng Santa phải qua cửa PCE trước](https://vien.wangshengfeng.dpdns.org/vi/1806911653021542381.md)
 - [2026-12-20 Tin ngày 19/12: Đánh Đài Loan hay giữ Trung Nam Hải, thông cáo bị bóc mẽ, răn đe Cuba leo thang](https://vien.wangshengfeng.dpdns.org/vi/198027805723846641.md)
