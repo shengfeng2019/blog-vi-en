@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-24 Dec 23 Headlines: Trump Texts a Trade War at 2 a.m., Xinhua Names Pan Shiyi, Core PCE Rises to 3.4%](https://vien.wangshengfeng.dpdns.org/3315420127312804205.md)
 - [2026-12-23 Dec 22 Headlines: Congress Reclaims the Chip Threshold 331 to 0, Huining's 62-Death Account Reports Only the Numerator, Orbital Missile](https://vien.wangshengfeng.dpdns.org/3938605395493061661.md)
 - [2026-12-22 Dec 21 Headlines: AI Agents Lose a Third, Who Pays for Shanghai's Hard-to-Get Rides, a Provincial Party Chief Reads Banned Books](https://vien.wangshengfeng.dpdns.org/1710629157165492339.md)
 - [2026-12-21 Dec 20 Headlines: The Diseased-Pork Chain Went Blind, Vance Booed by His Own Side, the Santa Rally Must Clear the PCE Hurdle First](https://vien.wangshengfeng.dpdns.org/1806911653021542381.md)
