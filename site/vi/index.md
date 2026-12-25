@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-25 Tin ngày 24/12: Đình chiến kéo dài nửa năm, Hồ Hành Hoa 210 triệu nhân dân tệ USDT, SpaceX thừa nhận giới hạn tốc độ Starlink](https://vien.wangshengfeng.dpdns.org/vi/1238200453351131939.md)
 - [2026-12-24 Tin ngày 23/12: Trump nhắn tin chiến tranh thương mại lúc 2 giờ sáng, Tân Hoa Xã điểm danh Phan Thạch Ngật, PCE cốt lõi lên 3,4%](https://vien.wangshengfeng.dpdns.org/vi/3315420127312804205.md)
 - [2026-12-23 Tin ngày 22/12: Quốc hội 331 so với 0 thu hồi ngưỡng chip, sổ 62 người chết Hội Ninh chỉ báo tử số, tên lửa quỹ đạo](https://vien.wangshengfeng.dpdns.org/vi/3938605395493061661.md)
 - [2026-12-22 Tin ngày 21/12: Tác nhân AI lỗ một phần ba, ai trả tiền cho việc khó gọi xe ở Thượng Hải, bí thư tỉnh ủy đọc sách cấm](https://vien.wangshengfeng.dpdns.org/vi/1710629157165492339.md)
