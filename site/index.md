@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-29 Dec 28 Headlines: Trump Text Says Taiwan Is China, U.S. Airstrike on Cuba, CXMT Removed from Blacklist](https://vien.wangshengfeng.dpdns.org/4762729216279171626.md)
 - [2026-12-28 Dec 27 Headlines: AI Hackers Slip into 50+ Payment Ports, Hamilton Cannot Enter China, Starlink Drifts into Ningbo Port](https://vien.wangshengfeng.dpdns.org/8938711625030846450.md)
 - [2026-12-27 Dec 26 Headlines: Tankers Mass in Florida, the Death of Huawei's 22-Year-Old New Employee, Tax Back-Payments Turn into an Asset Inventory](https://vien.wangshengfeng.dpdns.org/5082880445477600842.md)
 - [2026-12-26 Dec 25 Headlines: A Wall Within the Wall — Henan Blocks 4.2 Million Domains, AI Agents Hold a Group Wedding, Christmas Trees Taken Down Overnight](https://vien.wangshengfeng.dpdns.org/7182442864721323470.md)

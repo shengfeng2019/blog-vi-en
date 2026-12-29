@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-29 Tin ngày 28/12: Tin nhắn của Trump nói Đài Loan là Trung Quốc, Mỹ không kích Cuba, CXMT ra khỏi danh sách đen](https://vien.wangshengfeng.dpdns.org/vi/4762729216279171626.md)
 - [2026-12-28 Tin ngày 27/12: Tin tặc AI lẻn vào hơn 50 cổng thanh toán, Hamilton không vào được Trung Quốc, Starlink trôi vào cảng Ninh Ba](https://vien.wangshengfeng.dpdns.org/vi/8938711625030846450.md)
 - [2026-12-27 Tin ngày 26/12: Máy bay tiếp dầu tập kết Florida, cái chết của nhân viên mới 22 tuổi Huawei, truy thu thuế biến thành kiểm kê gia sản](https://vien.wangshengfeng.dpdns.org/vi/5082880445477600842.md)
 - [2026-12-26 Tin ngày 25/12: Bức tường trong tường — Hà Nam chặn 4,2 triệu tên miền, tác nhân AI tổ chức đám cưới tập thể, cây Giáng sinh bị tháo trong đêm](https://vien.wangshengfeng.dpdns.org/vi/7182442864721323470.md)
