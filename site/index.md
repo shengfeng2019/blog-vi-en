@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2026-12-31 Dec 30 Headlines: Market Rescue Cannot Save the Stock Market, WeChat Video Fined 10,000 Rubles, Kim Jong Un Courts Trump Through Condemnation](https://vien.wangshengfeng.dpdns.org/3962626972018756847.md)
 - [2026-12-30 Dec 29 Headlines: Tan Qindong Dies, Kites Proposed to Be Banned Inside Beijing's Second Ring Road, 60 Minutes Films BYD](https://vien.wangshengfeng.dpdns.org/3026111590087378846.md)
 - [2026-12-29 Dec 28 Headlines: Trump Text Says Taiwan Is China, U.S. Airstrike on Cuba, CXMT Removed from Blacklist](https://vien.wangshengfeng.dpdns.org/4762729216279171626.md)
 - [2026-12-28 Dec 27 Headlines: AI Hackers Slip into 50+ Payment Ports, Hamilton Cannot Enter China, Starlink Drifts into Ningbo Port](https://vien.wangshengfeng.dpdns.org/8938711625030846450.md)
