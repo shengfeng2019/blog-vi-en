@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2027-01-02 Tin ngày 1/1: Sáu con thiên nga đen, đổi trang phục giữa phố Hàng Châu, hóa đơn thuế đắt hơn cả công ty](https://vien.wangshengfeng.dpdns.org/vi/3264200531661941588.md)
 - [2027-01-01 Tin ngày 31/12: Nhân dân tệ mạnh bề ngoài ai trả giá, Đạo luật Nhím ký rồi nhưng thương vụ vũ khí vẫn đóng băng, ba câu hỏi trong thông điệp năm mới](https://vien.wangshengfeng.dpdns.org/vi/8552771780875646311.md)
 - [2026-12-31 Tin ngày 30/12: Cứu thị trường không cứu được chứng khoán, video WeChat bị phạt 10.000 rúp, Kim Jong Un mượn lời lên án để tỏ thiện ý](https://vien.wangshengfeng.dpdns.org/vi/3962626972018756847.md)
 - [2026-12-30 Tin ngày 29/12: Đàm Tần Đông qua đời, bên trong vành đai 2 dự kiến cấm thả diều, 60 Minutes quay BYD](https://vien.wangshengfeng.dpdns.org/vi/3026111590087378846.md)

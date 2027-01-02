@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [2027-01-02 Jan 1 Headlines: Six Black Swans, a Street-Side Outfit Change in Hangzhou, a Tax Bill Bigger Than the Company](https://vien.wangshengfeng.dpdns.org/3264200531661941588.md)
 - [2027-01-01 Dec 31 Headlines: Who Pays for the Yuan's Hollow Strength, Porcupine Act Signed but Arms Sale Still Frozen, Three Questions in the New Year Address](https://vien.wangshengfeng.dpdns.org/8552771780875646311.md)
 - [2026-12-31 Dec 30 Headlines: Market Rescue Cannot Save the Stock Market, WeChat Video Fined 10,000 Rubles, Kim Jong Un Courts Trump Through Condemnation](https://vien.wangshengfeng.dpdns.org/3962626972018756847.md)
 - [2026-12-30 Dec 29 Headlines: Tan Qindong Dies, Kites Proposed to Be Banned Inside Beijing's Second Ring Road, 60 Minutes Films BYD](https://vien.wangshengfeng.dpdns.org/3026111590087378846.md)
